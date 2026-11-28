@@ -1,7 +1,7 @@
 // Weather Portal - fetches live weather from the OpenWeatherMap API
 
 // 1. Paste your own API key from openweathermap.org between the quotes
-const API_KEY = "afbeca20bc2bfe9dd36c24c6e0bd0519";
+const API_KEY = "PASTE_YOUR_API_KEY_HERE";
 const BASE_URL = "https://api.openweathermap.org/data/2.5";
 const TIMEOUT_MS = 15000;      // stop waiting after 15 seconds
 const CACHE_MS = 10 * 60 * 1000; // keep results for 10 minutes
